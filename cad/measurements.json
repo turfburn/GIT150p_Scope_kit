@@ -1,0 +1,941 @@
+{
+  "_note": {
+    "about": "Merged 2026-11-15: original 2026-11-09 file (measurements_2026-11-09_original.json, from the transfer zip) restored over the 11-13 rebuild; later measurements kept."
+  },
+  "focuser": {
+    "bushing_outer_major": {
+      "value": 44.83,
+      "unit": "mm",
+      "status": "measured",
+      "source": "01_equipment.md factory bushing thread OD [2026-11-09 original: 44.7]"
+    },
+    "bushing_outer_pitch": {
+      "value": 2.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "01_equipment.md 19.8 mm across 10 crests"
+    },
+    "boss_od_top": {
+      "value": 49.1,
+      "unit": "mm",
+      "status": "measured",
+      "source": "01_equipment.md"
+    },
+    "boss_od_base": {
+      "value": 50.4,
+      "unit": "mm",
+      "status": "measured",
+      "source": "01_equipment.md"
+    },
+    "boss_exposed_len": {
+      "value": 33,
+      "unit": "mm",
+      "status": "measured",
+      "source": "01_equipment.md 33 mm plain"
+    },
+    "boss_bore_depth": {
+      "value": 43.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-08: internal body depth of the boss (threads 38.85 of it)"
+    },
+    "boss_depth": {
+      "value": 38.85,
+      "unit": "mm",
+      "status": "measured",
+      "source": "threaded length of the scope receiver, caliper 2026-11-08"
+    },
+    "oring_id": {
+      "value": 34.65,
+      "unit": "mm",
+      "status": "published",
+      "source": "01_equipment.md AS568-028"
+    },
+    "oring_cs": {
+      "value": 1.78,
+      "unit": "mm",
+      "status": "published",
+      "source": "01_equipment.md AS568-028"
+    },
+    "band_h": {
+      "value": 7.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "11_fits: measured off the v2.3 insert mesh"
+    },
+    "band_groove_d": {
+      "value": null,
+      "unit": "mm",
+      "status": "unknown",
+      "source": "08: 33.4 assumed (need() default)"
+    },
+    "band_t": {
+      "value": 0.7,
+      "unit": "mm",
+      "status": "measured",
+      "source": "brass band thickness"
+    },
+    "thumbscrew_len": {
+      "value": 7,
+      "unit": "mm",
+      "status": "published",
+      "source": "01_equipment.md 3x M4x7 thumbscrews"
+    },
+    "thumbscrew_n": {
+      "value": 3,
+      "unit": "",
+      "status": "measured",
+      "source": "01_equipment.md"
+    },
+    "finder_knob_r": {
+      "value": null,
+      "unit": "mm",
+      "status": "unknown",
+      "source": "not recovered"
+    },
+    "motor_side_clear": {
+      "value": 54.6,
+      "unit": "mm",
+      "status": "inferred",
+      "source": "the author: open down to the tube (54.6 at the boss + tube curvature); confirm the boss/housing OD within 5 mm of the face"
+    },
+    "boss_fillet_r": {
+      "value": 21.6,
+      "unit": "mm",
+      "status": "rejected",
+      "source": "2026-11-15: concave fillet tangent to the boss at boss_exposed_len (33) reaching the tube top at boss_face_above_tube (54.6); matches ~1 mm side clearance of the author's Ø30 knob (clamp_manual_*) and the replaced Ø32 v2.1 knob. Confirm with a 9 o'clock depth profile. Confirmed 2026-11-15: model predicts the earlier Ø32 knob hits (~0.6) and the author confirms it did; new knob ~1 mm matches. REJECTED 2026-11-15: M5 measured 22.8 clear below the knob (fillet model 9.9). Use scope_context_v3."
+    },
+    "bushing_flange_od": {
+      "value": 56.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "skywatcher150pfocuserbushing.stl"
+    },
+    "bushing_len": {
+      "value": 22.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "STL"
+    },
+    "bushing_flange_t": {
+      "value": 2.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "caliper 2026-11-08"
+    },
+    "bushing_inner_major": {
+      "value": 36.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "STL; SVBONY ring thread measured 35"
+    },
+    "bushing_inner_pitch": {
+      "value": 1.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "STL"
+    },
+    "bushing_exposed_at_focus": {
+      "value": 0.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-08: bushing + SVBONY ring run fully tight; focus is set by strut stops (21 camera / 5 visual). Seat = 2 + 12.23 = 14.23 above boss face"
+    },
+    "boss_thread_note": {
+      "value": 0,
+      "unit": "-",
+      "status": "measured",
+      "source": "receiver threads are partial and vary in diameter: hold only, never focus on them"
+    },
+    "stock_focuser_len": {
+      "value": 40.25,
+      "unit": "mm",
+      "status": "measured",
+      "source": "stock threaded drawtube overall"
+    },
+    "stock_focuser_hex": {
+      "value": 7.14,
+      "unit": "mm",
+      "status": "measured",
+      "source": "stock drawtube hex head"
+    },
+    "svbony_ring_h": {
+      "value": 12.23,
+      "unit": "mm",
+      "status": "measured",
+      "source": "SVBONY clamp ring above printed flange"
+    },
+    "receiver_bore": {
+      "value": 31.7,
+      "unit": "mm",
+      "status": "measured",
+      "source": "SVBONY 1.25 bore"
+    },
+    "band_relaxed_od": {
+      "value": 39.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "SVBONY brass split band, relaxed"
+    },
+    "band_open_gap": {
+      "value": 28.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "split gap when relaxed"
+    },
+    "thumbscrew": {
+      "value": 4,
+      "unit": "M",
+      "status": "measured",
+      "source": "SVBONY thumbscrews are M4x0.7, run in the M4 inserts"
+    },
+    "boss_tip_to_tube_inner": {
+      "value": 60.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "boss tip -> where it meets the inside of the tube wall"
+    },
+    "cam_m42": {
+      "value": 1,
+      "unit": "bool",
+      "status": "measured",
+      "source": "SV705C front is a MALE M42x0.75 thread on a raised ring; the 1.25in nosepiece screws on as a female cup (photo 2026-11-08)"
+    },
+    "cam_nosepiece_len": {
+      "value": 12.53,
+      "unit": "mm",
+      "status": "measured",
+      "source": "nosepiece shoulder (barrel step) -> top face that seats on the camera ring, caliper 2026-11-08"
+    },
+    "cam_m42_thread_len": {
+      "value": 4.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-08: 705C male M42 thread length 4 mm, ends at a flat face that rings tighten against (sensor-tilt datum). A 5 mm M42F->M48M ring fully covers it, so the ring face becomes the seat."
+    },
+    "housing_w": {
+      "value": 55.3,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-15 (M2): housing block width 3-9 o'clock, ~40 below the boss tip; top corner looks rounded (photo), knob clears it by <1"
+    },
+    "housing_wall_start": {
+      "value": 35.5,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-15 (M3): boss tip down to the top edge of the housing side wall at 9 o'clock"
+    },
+    "collar_top_below_tip": {
+      "value": 42.3,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-15 (M1, read as the top of the shroud collar beside the housing; v3 model 42.0)"
+    },
+    "clear_below_knob": {
+      "value": 22.8,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-15 (M5): knob bottom face down to the surface at r 33.3 (v3 model 21.5, fillet model 9.9 -> fillet model rejected)"
+    }
+  },
+  "hardware": {
+    "m4_clear": {
+      "value": 4.48,
+      "unit": "mm",
+      "status": "measured",
+      "source": "Ø of the bolt/arm holes in the printed v2.3 frame base mesh (= the original value) [2026-11-09 original: 4.5]"
+    },
+    "m4_head_d": {
+      "value": 7.0,
+      "unit": "mm",
+      "status": "published",
+      "source": "ISO 4762 SHCS"
+    },
+    "m4_insert_hole": {
+      "value": 5.6,
+      "unit": "mm",
+      "status": "measured",
+      "source": "11_fits (works on frame/insert parts)"
+    },
+    "m4_insert_depth": {
+      "value": 6.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "11_fits"
+    },
+    "m5_clear": {
+      "value": 5.5,
+      "unit": "mm",
+      "status": "published",
+      "source": "ISO normal fit"
+    },
+    "m5_insert_hole": {
+      "value": 6.4,
+      "unit": "mm",
+      "status": "assumed",
+      "source": "typical M5 brass insert; calibrate with parts/insert_coupon"
+    },
+    "m5_insert_depth": {
+      "value": 7.0,
+      "unit": "mm",
+      "status": "assumed",
+      "source": "typical"
+    },
+    "byj_body_d": {
+      "value": 28,
+      "unit": "mm",
+      "status": "published",
+      "source": "Elegoo kit datasheet 28BYJ48 (Fulling), uploaded 2026-11-13"
+    },
+    "byj_body_h": {
+      "value": 19,
+      "unit": "mm",
+      "status": "published",
+      "source": "Elegoo kit datasheet 28BYJ48 (Fulling), uploaded 2026-11-13"
+    },
+    "byj_boss_d": {
+      "value": 9,
+      "unit": "mm",
+      "status": "published",
+      "source": "Elegoo kit datasheet 28BYJ48 (Fulling), uploaded 2026-11-13"
+    },
+    "byj_boss_h": {
+      "value": 1.5,
+      "unit": "mm",
+      "status": "published",
+      "source": "Elegoo kit datasheet 28BYJ48 (Fulling), uploaded 2026-11-13"
+    },
+    "byj_ear_pitch": {
+      "value": 35,
+      "unit": "mm",
+      "status": "published",
+      "source": "Elegoo kit datasheet 28BYJ48 (Fulling), uploaded 2026-11-13 ±0.1"
+    },
+    "byj_ear_hole": {
+      "value": 4.2,
+      "unit": "mm",
+      "status": "published",
+      "source": "Elegoo kit datasheet 28BYJ48 (Fulling), uploaded 2026-11-13"
+    },
+    "byj_ear_r": {
+      "value": 3.5,
+      "unit": "mm",
+      "status": "published",
+      "source": "Elegoo kit datasheet 28BYJ48 (Fulling), uploaded 2026-11-13"
+    },
+    "byj_shaft_d": {
+      "value": 5,
+      "unit": "mm",
+      "status": "published",
+      "source": "Elegoo kit datasheet 28BYJ48 (Fulling), uploaded 2026-11-13"
+    },
+    "byj_shaft_flat": {
+      "value": 3,
+      "unit": "mm",
+      "status": "published",
+      "source": "Elegoo kit datasheet 28BYJ48 (Fulling), uploaded 2026-11-13"
+    },
+    "byj_shaft_len": {
+      "value": 10,
+      "unit": "mm",
+      "status": "published",
+      "source": "Elegoo kit datasheet 28BYJ48 (Fulling), uploaded 2026-11-13 [2026-11-09 original: 9.0]"
+    },
+    "byj_shaft_offset": {
+      "value": 8,
+      "unit": "mm",
+      "status": "published",
+      "source": "Elegoo kit datasheet 28BYJ48 (Fulling), uploaded 2026-11-13"
+    },
+    "byj_cap_w": {
+      "value": 14.5,
+      "unit": "mm",
+      "status": "published",
+      "source": "Elegoo kit datasheet 28BYJ48 (Fulling), uploaded 2026-11-13 wire cap width"
+    },
+    "byj_cap_reach": {
+      "value": 17.5,
+      "unit": "mm",
+      "status": "published",
+      "source": "Elegoo kit datasheet 28BYJ48 (Fulling), uploaded 2026-11-13 cap face from body centre"
+    },
+    "byj_ear_t": {
+      "value": 0.83,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author caliper 2026-11-13"
+    },
+    "foam_liner": {
+      "value": 1.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "adhesive foam on hand"
+    },
+    "m4_head_h": {
+      "value": 4.0,
+      "unit": "mm",
+      "status": "published",
+      "source": "ISO 4762 SHCS"
+    }
+  },
+  "ota": {
+    "tube_od": {
+      "value": 184.9,
+      "unit": "mm",
+      "status": "measured",
+      "source": "01_equipment.md string circumference"
+    },
+    "boss_face_above_tube": {
+      "value": 54.6,
+      "unit": "mm",
+      "status": "measured",
+      "source": "01_equipment.md boss tip above tube surface"
+    },
+    "strut_d": {
+      "value": 15.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "01_equipment.md"
+    },
+    "strut_center_r": {
+      "value": 102.7,
+      "unit": "mm",
+      "status": "measured",
+      "source": "01_equipment.md"
+    },
+    "strut_spacing": {
+      "value": 205.4,
+      "unit": "mm",
+      "status": "measured",
+      "source": "01_equipment.md"
+    },
+    "focal_length": {
+      "value": 749.5,
+      "unit": "mm",
+      "status": "measured",
+      "source": "plate solves 749.3-749.8"
+    },
+    "strut_delta_camera": {
+      "value": 21.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "2026-11-06: camera focus 21 mm shorter than factory stop"
+    },
+    "visual_stop": {
+      "value": 5.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "in use 2026-11-08"
+    },
+    "camera_stop": {
+      "value": 16.0,
+      "unit": "mm",
+      "status": "inferred",
+      "source": "printed set 16+5; user said 15 once; caliper it"
+    },
+    "strut_collapse_below_camera": {
+      "value": null,
+      "unit": "mm",
+      "status": "unknown",
+      "source": "NOT A CONSTRAINT: struts collapse far more than any stop thickness; stops are just printed spacers. Kept for reference only."
+    },
+    "aperture": {
+      "value": 150.0,
+      "unit": "mm",
+      "status": "published",
+      "source": "150P"
+    },
+    "secondary_minor": {
+      "value": 47.5,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-08 ruler: 47-48 mm; matches retailer 48 mm / 32% obstruction"
+    },
+    "tube_wall": {
+      "value": 1.0,
+      "unit": "mm",
+      "status": "assumed",
+      "source": "steel tube wall"
+    },
+    "cam_shoulder_to_sensor": {
+      "value": null,
+      "unit": "mm",
+      "status": "unknown",
+      "source": "705C 1.25in nosepiece shoulder -> sensor plane (SharpCap/SVBONY spec or measure)"
+    },
+    "strut_count": {
+      "value": 2,
+      "unit": "count",
+      "status": "published",
+      "source": "Virtuoso 150P: pair of struts (S&T / reviews)"
+    }
+  },
+  "dovetail": {
+    "bar_gap": {
+      "value": null,
+      "unit": "mm",
+      "status": "unknown",
+      "source": "not recovered"
+    },
+    "vixen_h": {
+      "value": 15.0,
+      "unit": "mm",
+      "status": "published",
+      "source": "Vixen-style standard"
+    },
+    "vixen_narrow": {
+      "value": 36.1,
+      "unit": "mm",
+      "status": "published",
+      "source": "Vixen-style standard"
+    },
+    "vixen_wide": {
+      "value": 44.1,
+      "unit": "mm",
+      "status": "published",
+      "source": "Vixen-style standard"
+    },
+    "zenith_clearance": {
+      "value": null,
+      "unit": "mm",
+      "status": "unknown",
+      "source": "finder/shoe top -> GTi arm at zenith"
+    }
+  },
+  "finder": {
+    "shoe_depth": {
+      "value": 9.0,
+      "unit": "mm",
+      "status": "published",
+      "source": "Synta shoe"
+    },
+    "shoe_floor_w": {
+      "value": 34.6,
+      "unit": "mm",
+      "status": "published",
+      "source": "Synta finder shoe slot at floor"
+    },
+    "shoe_wall_deg": {
+      "value": 60,
+      "unit": "deg",
+      "status": "published",
+      "source": "Synta shoe"
+    },
+    "sv165_mass": {
+      "value": 342,
+      "unit": "g",
+      "status": "published",
+      "source": "SVBONY"
+    }
+  },
+  "printer": {
+    "snap_clearance": {
+      "value": 0.25,
+      "unit": "mm",
+      "status": "measured",
+      "source": "strut stops print fine at 0.25 diametral"
+    },
+    "bed_x": {
+      "value": 256,
+      "unit": "mm",
+      "status": "published",
+      "source": "added 2026-11-15 for build.py checks: Elegoo Centauri Carbon 2 build volume / typical filament density"
+    },
+    "bed_y": {
+      "value": 256,
+      "unit": "mm",
+      "status": "published",
+      "source": "added 2026-11-15 for build.py checks: Elegoo Centauri Carbon 2 build volume / typical filament density"
+    },
+    "bed_z": {
+      "value": 256,
+      "unit": "mm",
+      "status": "published",
+      "source": "added 2026-11-15 for build.py checks: Elegoo Centauri Carbon 2 build volume / typical filament density"
+    },
+    "petg_density": {
+      "value": 1.27,
+      "unit": "g/cm3",
+      "status": "published",
+      "source": "added 2026-11-15 for build.py checks: Elegoo Centauri Carbon 2 build volume / typical filament density"
+    },
+    "pla_density": {
+      "value": 1.24,
+      "unit": "g/cm3",
+      "status": "published",
+      "source": "added 2026-11-15 for build.py checks: Elegoo Centauri Carbon 2 build volume / typical filament density"
+    },
+    "petg_gf_density": {
+      "value": 1.33,
+      "unit": "g/cm3",
+      "status": "published",
+      "source": "added 2026-11-15 for build.py checks: Elegoo Centauri Carbon 2 build volume / typical filament density [2026-11-09 original: 1.35]"
+    },
+    "asa_density": {
+      "value": 1.07,
+      "unit": "g/cm3",
+      "status": "published",
+      "source": "added 2026-11-15 for build.py checks: Elegoo Centauri Carbon 2 build volume / typical filament density"
+    },
+    "layer_min": {
+      "value": 0.12,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author: prints 0.12 layers accurately"
+    }
+  },
+  "shroud": {
+    "upper_id": {
+      "value": 87.0,
+      "unit": "mm",
+      "status": "inferred",
+      "source": "shroud thread 2026-11-07 (check whether radius or diameter against the STL)"
+    },
+    "lower_excess_at_camera": {
+      "value": 9.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "lower tier 9 mm too tall at camera position"
+    },
+    "travel_required": {
+      "value": 16.0,
+      "unit": "mm",
+      "status": "inferred",
+      "source": "camera -> visual"
+    },
+    "travel_design": {
+      "value": 18.0,
+      "unit": "mm",
+      "status": "inferred",
+      "source": "covers 3 mm visual stop"
+    },
+    "hook_id": {
+      "value": 14.8,
+      "unit": "mm",
+      "status": "measured",
+      "source": "shroud hooks"
+    },
+    "hook_mouth": {
+      "value": 13.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "shroud hooks"
+    }
+  },
+  "controller": {
+    "disp_pcb_w": {
+      "value": 120.0,
+      "unit": "mm",
+      "status": "published",
+      "source": "JC4827W543 vendor drawing docs/vendor/JC4827W543/structure_2.png (back view, dimensioned): 120 incl. the corner ears; main body ~106.5 (scaled)"
+    },
+    "disp_pcb_h": {
+      "value": 70.2,
+      "unit": "mm",
+      "status": "published",
+      "source": "JC4827W543 vendor drawing docs/vendor/JC4827W543/structure_2.png (back view, dimensioned)"
+    },
+    "disp_hole_pitch_x": {
+      "value": 112.6,
+      "unit": "mm",
+      "status": "published",
+      "source": "JC4827W543 vendor drawing docs/vendor/JC4827W543/structure_2.png (back view, dimensioned); Ø3.2 holes in the corner ears, R1.6"
+    },
+    "disp_hole_pitch_y": {
+      "value": 62.1,
+      "unit": "mm",
+      "status": "published",
+      "source": "JC4827W543 vendor drawing docs/vendor/JC4827W543/structure_2.png (back view, dimensioned)"
+    },
+    "disp_glass_w": {
+      "value": 105.8,
+      "unit": "mm",
+      "status": "inferred",
+      "source": "scaled off docs/vendor/JC4827W543/structure_1.jpg (front photo, holes as scale): x 7.1..112.9 of 120, centred; caliper"
+    },
+    "disp_glass_h": {
+      "value": 66.6,
+      "unit": "mm",
+      "status": "inferred",
+      "source": "scaled off structure_1.jpg: y 2.1..68.7 of 70.2 (centre 0.3 below the PCB centre, ignored); caliper"
+    },
+    "disp_active_w": {
+      "value": 95.04,
+      "unit": "mm",
+      "status": "inferred",
+      "source": "4.3in 480x272 IPS panel standard active area; not on the JC4827W543 drawing; check against the lit screen"
+    },
+    "disp_active_h": {
+      "value": 53.86,
+      "unit": "mm",
+      "status": "inferred",
+      "source": "as disp_active_w"
+    },
+    "disp_pcb_t": {
+      "value": null,
+      "unit": "mm",
+      "status": "unknown",
+      "source": "caliper the display PCB edge (default 1.6)"
+    },
+    "disp_stack": {
+      "value": 5.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-17, caliper: glass front to the BACK of the PCB mount ears = 6.6 (PCB included). Stored as 6.6 minus disp_pcb_t (1.6 default) = 5.0; the sum 6.6 is the measured fact. Sets the front boss height"
+    },
+    "disp_back_parts": {
+      "value": 4.9,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-17, caliper: glass front to the top of the tallest back parts (P6/P7) = 11.5; minus 6.6 to the PCB back = 4.9 above the PCB back face"
+    },
+    "carrier_t": {
+      "value": 1.46,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-15"
+    },
+    "carrier_w": {
+      "value": 60.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-15"
+    },
+    "carrier_h": {
+      "value": 40.07,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-15"
+    },
+    "carrier_hole_pitch_x": {
+      "value": 53.7,
+      "unit": "mm",
+      "status": "measured",
+      "source": "hole edges 2.15 from the board edges, Ø2.0 (the author)"
+    },
+    "carrier_hole_pitch_y": {
+      "value": 33.77,
+      "unit": "mm",
+      "status": "measured",
+      "source": "as above"
+    },
+    "carrier_parts_h": {
+      "value": 17.04,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-18, caliper: perf bottom (solder face) to heatsink top 18.5, minus carrier_t 1.46 = tallest part above the perf top"
+    },
+    "carrier_tails": {
+      "value": 5.5,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-18, caliper: perf bottom to the tallest thing on the solder side 5.5"
+    },
+    "battery_l": {
+      "value": 52,
+      "unit": "mm",
+      "status": "measured",
+      "source": "12_controller.md: 7.4 V 800 mAh, 29 x 52 x 16, harness out the middle of a 29 x 16 end"
+    },
+    "battery_w": {
+      "value": 29,
+      "unit": "mm",
+      "status": "measured",
+      "source": "12_controller.md"
+    },
+    "battery_t": {
+      "value": 16,
+      "unit": "mm",
+      "status": "measured",
+      "source": "12_controller.md"
+    },
+    "switch_lever_w": {
+      "value": 3.9,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-18, caliper on the XA007: lever 3.9 x 3.9 (this: across the travel, along the 29 mm length)"
+    },
+    "switch_lever_t": {
+      "value": 3.9,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-18, caliper on the XA007: lever 3.9 x 3.9 (this: along the travel)"
+    },
+    "switch_travel": {
+      "value": 2.5,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-18, caliper on the XA007: lever moves 2.5 end to end"
+    },
+    "switch_lever_h": {
+      "value": 6.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-18, caliper on the XA007: lever stands 6.0 proud of the switch housing"
+    },
+    "switch_housing_h": {
+      "value": 7.3,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-18, caliper on the XA007: housing top is 7.3 above the mounting tab's top surface"
+    },
+    "switch_hole_housing": {
+      "value": 6.05,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-18, caliper on the XA007: far edge of the Ø2.7 tab hole to the near edge of the housing 6.05 (so hole centre to housing 4.70)"
+    },
+    "switch_housing_lever": {
+      "value": 3.25,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-18, caliper on the XA007: housing near edge to the lever's near face, lever at the tab-side end of its travel 3.25"
+    },
+    "magnet_d": {
+      "value": 7.9,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author's hidden magnets (SESSION_SUMMARY 11-14): 4x 7.9 x 1.76 discs, Ø8.3 pockets, 0.36 skin, 30 mm square"
+    },
+    "magnet_t": {
+      "value": 1.76,
+      "unit": "mm",
+      "status": "measured",
+      "source": "as magnet_d"
+    },
+    "gx12_hole_d": {
+      "value": null,
+      "unit": "mm",
+      "status": "unknown",
+      "source": "GX12-4 panel socket thread (M12): caliper the thread OD and the nut across corners (default hole 12.3, nut 16 AC)"
+    }
+  },
+  "pod": {
+    "sw_cutout": {
+      "value": 14.0,
+      "unit": "mm",
+      "status": "typical",
+      "source": "MX/Kailh Box plate cutout, published typical; test-print a cutout coupon (16_button_pod.md)"
+    },
+    "sw_plate_t": {
+      "value": 1.5,
+      "unit": "mm",
+      "status": "typical",
+      "source": "MX/Kailh Box plate thickness the clips are made for (1.2-1.6 works)"
+    },
+    "sw_below": {
+      "value": 8.3,
+      "unit": "mm",
+      "status": "typical",
+      "source": "Kailh Box below the plate: ~5 housing + ~3.3 pins, typical; caliper on arrival"
+    },
+    "enc_bushing_d": {
+      "value": 7.0,
+      "unit": "mm",
+      "status": "typical",
+      "source": "EC11 M7x0.75 bushing, typical; caliper on arrival"
+    },
+    "enc_body": {
+      "value": 12.0,
+      "unit": "mm",
+      "status": "published",
+      "source": "the author 2026-11-19, vendor photo of the WWZMDiB EC11 (dimensioned): body 1.2 cm square"
+    },
+    "enc_tab_r": {
+      "value": null,
+      "unit": "mm",
+      "status": "unknown",
+      "source": "EC11 anti-rotation tab: centre distance from the shaft axis (caliper; until then no tab hole is cut)"
+    },
+    "cable_od": {
+      "value": 5.5,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-20: pod cable OD 5.5"
+    },
+    "module_w": {
+      "value": 23.5,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-20: MCP23017 board 38.5 x 23.5"
+    },
+    "module_l": {
+      "value": 38.5,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-20: MCP23017 board 38.5 x 23.5"
+    },
+    "module_hole_x": {
+      "value": 18.7,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-20: 2 holes, d 2.0, hole EDGE 1.4 in from the side and end edges, at the end opposite the cable connector -> centres 2.4 in, 23.5 - 4.8 apart"
+    },
+    "module_hole_y": {
+      "value": 2.4,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-20: hole centre from the board end opposite the connector (edge 1.4 + r 1.0). Only 2 holes, both at that end"
+    },
+    "module_comp_h": {
+      "value": 9.4,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-20: tallest part 11 incl. the 1.6 board (pin headers, component side) -> 9.4 above the board"
+    },
+    "enc_shaft_above": {
+      "value": 20.0,
+      "unit": "mm",
+      "status": "published",
+      "source": "the author 2026-11-19, vendor photo of the WWZMDiB EC11 (dimensioned): shaft top to the body's mounting face 2 cm (overall 3 cm incl. pins); caliper"
+    },
+    "enc_knurl_l": {
+      "value": 12.0,
+      "unit": "mm",
+      "status": "published",
+      "source": "the author 2026-11-19, vendor photo of the WWZMDiB EC11 (dimensioned): knurled + slotted shaft 1.2 cm above the bushing; so bushing ~8 incl. shoulder; caliper"
+    },
+    "enc_shaft_d": {
+      "value": 6.0,
+      "unit": "mm",
+      "status": "typical",
+      "source": "EC11 knurled shaft Ø6 (photo not dimensioned); caliper"
+    },
+    "leg_d": {
+      "value": 30.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-20: tripod leg round OD 30"
+    },
+    "module_conn_h": {
+      "value": 5.4,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-20: PH2.0 connector 7 incl. the 1.6 board -> 5.4 above it (component side)"
+    },
+    "module_solder_h": {
+      "value": 2.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-20: underside (solder side) protrusions 2"
+    },
+    "module_pcb_t": {
+      "value": 1.6,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-20: board 1.6 thick"
+    },
+    "module_wired_h": {
+      "value": 25.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-22: module with Dupont connectors on the headers and the wires out the top ~25 tall (taken from the board underside, incl. the 1.6 board)"
+    },
+    "sw_wire_below": {
+      "value": 9.0,
+      "unit": "mm",
+      "status": "measured",
+      "source": "the author 2026-11-22: switch wires + solder hang ~9 down from the top (deck/plate top)"
+    }
+  }
+}

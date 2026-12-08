@@ -1,0 +1,6 @@
+# PlatformIO / Python build output
+.pio/
+build/
+__pycache__/
+*.pyc
+.vscode/
